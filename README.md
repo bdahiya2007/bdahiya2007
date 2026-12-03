@@ -1,6 +1,6 @@
 # Hi, I'm Balraj Dahiya 👋
 
-I build secure, production-style cloud systems on AWS. Every project below was deployed and verified on AWS, then torn down to control cost. Each uses least-privilege IAM and ships through CI/CD with **no long-lived AWS credentials** (GitHub Actions OIDC).
+I build secure, production-style cloud systems on AWS. Every project below was deployed and verified on AWS, with cost kept low: billed features are off by default and stacks are torn down when idle. Each uses least-privilege IAM and ships through CI/CD with **no long-lived AWS credentials** (GitHub Actions OIDC).
 
 ## Projects
 
